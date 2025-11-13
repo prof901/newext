@@ -1,0 +1,13 @@
+<!DOCTYPEHTML>
+<html>
+<head>
+<title>USER REGISTRATION FORM</title>
+</head>
+<body="center">
+<label>NAME:</label>
+<textarea></textarea><br><br>
+<label>e-mail:</label>
+<textarea></textarea><br><br>
+<button>SUBMIT</button>
+</body>
+</html>
